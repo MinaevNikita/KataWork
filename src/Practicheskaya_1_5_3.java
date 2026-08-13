@@ -43,6 +43,7 @@ public class Practicheskaya_1_5_3 {
 
             return result;
         }
+        return numbers;
     }
 
     public static int[] getMiddlePartWithCopy(int[] numbers) {
